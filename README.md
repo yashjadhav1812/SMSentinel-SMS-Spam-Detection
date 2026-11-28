@@ -1,1 +1,1 @@
-# SmSentinel
+# SMSentinel
