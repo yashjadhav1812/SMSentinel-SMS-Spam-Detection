@@ -18,7 +18,8 @@ env/
 .vscode/
 .idea/
 
-# Local data / logs
+# Dataset (auto-downloaded by train.py)
 data/*.csv
+
+# Logs
 *.log
-EOF
