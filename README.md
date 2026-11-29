@@ -81,7 +81,6 @@ Open `http://127.0.0.1:5000` in your browser.
 
 ```text
 SMSentinel/
-├── .gitignore           # Git ignore rules
 ├── app.py               # Flask server, URL/heuristic inspection & API routes
 ├── train.py             # Model training, comparison & evaluation pipeline
 ├── preprocess.py        # Text cleaning & normalization helpers
