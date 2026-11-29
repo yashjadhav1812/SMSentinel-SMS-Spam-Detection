@@ -81,12 +81,17 @@ Open `http://127.0.0.1:5000` in your browser.
 
 ```text
 SMSentinel/
+├── .gitignore           # Git ignore rules
 ├── app.py               # Flask server, URL/heuristic inspection & API routes
 ├── train.py             # Model training, comparison & evaluation pipeline
 ├── preprocess.py        # Text cleaning & normalization helpers
 ├── metrics.json         # Saved model benchmarks & live usage counters
 ├── model.joblib         # Serialized TF-IDF + classifier pipeline
 ├── requirements.txt     # Python dependencies
+├── README.md            # Project documentation
+├── .gitignore           # Git ignore rules
+├── data/                # Dataset directory (auto-downloaded by train.py)
+│   └── spam.csv         # UCI SMS Spam Collection (created after training)
 └── templates/
     └── index.html       # SMSentinel web UI
 ```
