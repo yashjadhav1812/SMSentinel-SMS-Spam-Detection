@@ -94,3 +94,12 @@ SMSentinel/
 └── templates/
     └── index.html       # SMSentinel web UI
 ```
+---
+
+<div align="center">
+  
+**Developed with ❤️ By Yash Jadhav**
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
