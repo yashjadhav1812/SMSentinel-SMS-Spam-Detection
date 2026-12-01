@@ -89,8 +89,8 @@ SMSentinel/
 ├── requirements.txt     # Python dependencies
 ├── README.md            # Project documentation
 ├── .gitignore           # Git ignore rules
-├── Data/                # Dataset directory (auto-downloaded by train.py)
+├── data/                # Dataset directory (auto-downloaded by train.py)
 │   └── Spam.csv         # UCI SMS Spam Collection (created after training)
-└── Templates/
+└── templates/
     └── index.html       # SMSentinel web UI
 ```
