@@ -122,10 +122,10 @@ def _load_metrics():
     with open(path) as f:
         return json.load(f)
 
-def _save_metrics(data):
+def _save_metrics():
     try:
         with open(RUNTIME_METRICS_PATH, "w") as f:
-            json.dump(data, f, indent=2)
+            json.dump(metrics, f, indent=2)
     except OSError:
         pass
 
