@@ -114,9 +114,20 @@ def inspect_heuristics(text, urls):
     return alerts
 
 
-def _save_metrics():
-    with open("metrics.json", "w") as f:
-        json.dump(metrics, f, indent=2)
+METRICS_PATH = "metrics.json"
+RUNTIME_METRICS_PATH = "/tmp/metrics.json" if os.environ.get("VERCEL") else "metrics.json"
+
+def _load_metrics():
+    path = RUNTIME_METRICS_PATH if os.path.exists(RUNTIME_METRICS_PATH) else METRICS_PATH
+    with open(path) as f:
+        return json.load(f)
+
+def _save_metrics(data):
+    try:
+        with open(RUNTIME_METRICS_PATH, "w") as f:
+            json.dump(data, f, indent=2)
+    except OSError:
+        pass
 
 
 def _check_rate_limit():
