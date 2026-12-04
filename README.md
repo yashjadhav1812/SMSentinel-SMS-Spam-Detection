@@ -1,4 +1,4 @@
-# 🛡️ SMSentinel — SMS Spam Detection
+# 🛡️ SMSpectra — SMS Spam Detection
 
 Real-time machine-learning web application that detects **spam and phishing SMS** messages, explains which words drove the verdict, inspects suspicious links and urgency heuristics, and supports batch scanning.
 
@@ -44,8 +44,8 @@ Evaluated on **1,034** unseen test messages (**4,135** training messages, strati
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yashjadhav1812/SMSentinel.git
-cd SMSentinel
+git clone https://github.com/yashjadhav1812/SMSpectra.git
+cd SMSpectra
 ```
 
 ### 2. Install dependencies
@@ -80,7 +80,7 @@ Open `http://127.0.0.1:5000` in your browser.
 ## 📁 Project Structure
 
 ```text
-SMSentinel/
+SMSpectra/
 ├── app.py               # Flask server, URL/heuristic inspection & API routes
 ├── train.py             # Model training, comparison & evaluation pipeline
 ├── preprocess.py        # Text cleaning & normalization helpers
