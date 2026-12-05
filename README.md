@@ -50,8 +50,8 @@ Evaluated on **1,034** unseen test messages (**4,135** training messages, strati
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yashjadhav1812/SMSpectra.git
-cd SMSpectra
+git clone https://github.com/yashjadhav1812/SMSpectra-SMS-Spam-Detection.git
+cd SMSpectra-SMS-Spam-Detection
 ```
 
 ### 2. Install dependencies
@@ -86,7 +86,7 @@ Open `http://127.0.0.1:5000` in your browser.
 ## 📁 Project Structure
 
 ```text
-SMSpectra/
+SMSpectra-SMS-Spam-Detection/
 ├── app.py               # Flask server, URL/heuristic inspection & API routes
 ├── train.py             # Model training, comparison & evaluation pipeline
 ├── preprocess.py        # Text cleaning & normalization helpers
@@ -99,6 +99,8 @@ SMSpectra/
 │   └── Spam.csv         # UCI SMS Spam Collection (created after training)
 └── templates/
     └── index.html       # SMSentinel web UI
+└── static/
+    └── logo.png
 ```
 ---
 
