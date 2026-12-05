@@ -1,0 +1,51 @@
+{
+  "best": "Naive Bayes",
+  "models": {
+    "Naive Bayes": {
+      "accuracy": 0.9894,
+      "precision": 0.9762,
+      "recall": 0.9389,
+      "f1": 0.9572,
+      "roc_auc": 0.9932
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9836,
+      "precision": 0.9385,
+      "recall": 0.9313,
+      "f1": 0.9349,
+      "roc_auc": 0.9964
+    },
+    "Linear SVM": {
+      "accuracy": 0.9865,
+      "precision": 0.9606,
+      "recall": 0.9313,
+      "f1": 0.9457,
+      "roc_auc": 0.9968
+    },
+    "Random Forest": {
+      "accuracy": 0.9865,
+      "precision": 1.0,
+      "recall": 0.8931,
+      "f1": 0.9435,
+      "roc_auc": 0.9963
+    }
+  },
+  "confusion": {
+    "tn": 900,
+    "fp": 3,
+    "fn": 8,
+    "tp": 123
+  },
+  "train_size": 4135,
+  "test_size": 1034,
+  "live_stats": {
+    "views": 17,
+    "total_checked": 207,
+    "ham": 200,
+    "spam": 7,
+    "tp": 1,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0
+  }
+}
