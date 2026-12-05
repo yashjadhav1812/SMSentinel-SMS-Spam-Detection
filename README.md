@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="assets/logo.png" width="100" alt="SMSpectra Logo">
+
 # 🛡️ SMSpectra — SMS Spam Detection
+
+</div>
 
 Real-time machine-learning web application that detects **spam and phishing SMS** messages, explains which words drove the verdict, inspects suspicious links and urgency heuristics, and supports batch scanning.
 
