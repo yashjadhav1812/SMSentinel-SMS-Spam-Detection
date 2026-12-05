@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" width="100" alt="SMSpectra Logo">
+<img src="static/logo.png" width="100" alt="SMSpectra Logo">
 
 # 🛡️ SMSpectra — SMS Spam Detection
 
